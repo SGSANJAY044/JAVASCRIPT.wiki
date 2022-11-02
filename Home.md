@@ -8,7 +8,7 @@ Acutally I find that the proper way of learn a language is doing a simple projec
 ***
 ## Calculator ##
 >I know Calculator is not under the category of games ,but calculator gives a better experience of coding with some complexity
-##Color Changer ##
+## Color Changer ##
 >Every one make Color Changer on click toogle so I dicided to make it by adjusting screen size 
 ## Hand Cricket ##
 >By Exploring JS game I came to know that game for Hand Cricket are rare so I created Hand Cricket js game 
